@@ -2,15 +2,15 @@ const DATA = {
   "source": {
     "sheet": "飞书多维表格（已中标厂站）"
   },
-  "updatedAt": "2026-11-13T06:54:08.032027+00:00",
+  "updatedAt": "2026-12-07T11:10:06.844714+00:00",
   "summary": {
     "provinces": 22,
-    "cities": 69,
-    "clients": 100,
-    "customerMarkers": 108,
-    "plants": 252,
-    "wastewaterPlants": 195,
-    "waterPlants": 57,
+    "cities": 70,
+    "clients": 102,
+    "customerMarkers": 110,
+    "plants": 255,
+    "wastewaterPlants": 197,
+    "waterPlants": 58,
     "regions": [
       "东",
       "北",
@@ -167,10 +167,10 @@ const DATA = {
       "province": "广东",
       "region": "南",
       "cityCount": 12,
-      "clientCount": 28,
-      "customerMarkerCount": 28,
-      "plantCount": 117,
-      "wastewaterCount": 95,
+      "clientCount": 29,
+      "customerMarkerCount": 29,
+      "plantCount": 118,
+      "wastewaterCount": 96,
       "waterCount": 22,
       "cities": [
         "东莞",
@@ -210,15 +210,16 @@ const DATA = {
       "id": "江苏",
       "province": "江苏",
       "region": "东",
-      "cityCount": 8,
-      "clientCount": 12,
-      "customerMarkerCount": 12,
-      "plantCount": 12,
-      "wastewaterCount": 9,
+      "cityCount": 9,
+      "clientCount": 13,
+      "customerMarkerCount": 13,
+      "plantCount": 13,
+      "wastewaterCount": 10,
       "waterCount": 3,
       "cities": [
         "南京",
         "启东",
+        "太仓",
         "如皋",
         "常州",
         "无锡",
@@ -226,8 +227,8 @@ const DATA = {
         "苏州",
         "镇江"
       ],
-      "lon": 120.0422125,
-      "lat": 32.0806375
+      "lon": 119.90384444444443,
+      "lat": 32.078377777777774
     },
     {
       "id": "江西",
@@ -287,9 +288,9 @@ const DATA = {
       "cityCount": 8,
       "clientCount": 10,
       "customerMarkerCount": 10,
-      "plantCount": 16,
+      "plantCount": 17,
       "wastewaterCount": 9,
-      "waterCount": 7,
+      "waterCount": 8,
       "cities": [
         "东阳",
         "台州",
@@ -712,10 +713,10 @@ const DATA = {
       "province": "广东",
       "city": "东莞",
       "region": "南",
-      "clientCount": 2,
-      "customerMarkerCount": 2,
-      "plantCount": 4,
-      "wastewaterCount": 2,
+      "clientCount": 3,
+      "customerMarkerCount": 3,
+      "plantCount": 5,
+      "wastewaterCount": 3,
       "waterCount": 2,
       "lon": 113.7518,
       "lat": 23.0207
@@ -916,6 +917,19 @@ const DATA = {
       "lat": 31.8119
     },
     {
+      "id": "江苏-太仓",
+      "province": "江苏",
+      "city": "太仓",
+      "region": "东",
+      "clientCount": 1,
+      "customerMarkerCount": 1,
+      "plantCount": 1,
+      "wastewaterCount": 1,
+      "waterCount": 0,
+      "lon": 118.7969,
+      "lat": 32.0603
+    },
+    {
       "id": "江苏-如皋",
       "province": "江苏",
       "city": "如皋",
@@ -1104,9 +1118,9 @@ const DATA = {
       "region": "东",
       "clientCount": 2,
       "customerMarkerCount": 2,
-      "plantCount": 7,
+      "plantCount": 8,
       "wastewaterCount": 4,
-      "waterCount": 3,
+      "waterCount": 4,
       "lon": 121.55,
       "lat": 29.875
     },
@@ -3004,7 +3018,7 @@ const DATA = {
       "lat": 23.0207,
       "id": "p33",
       "cityCustomerIndex": 1,
-      "cityCustomerTotal": 2
+      "cityCustomerTotal": 3
     },
     {
       "province": "广东",
@@ -3043,8 +3057,48 @@ const DATA = {
       "lon": 113.7518,
       "lat": 23.0207,
       "id": "p34",
+      "cityCustomerIndex": 2,
+      "cityCustomerTotal": 3
+    },
+    {
+      "province": "广东",
+      "city": "东莞",
+      "customer": "广东省水利水电第三工程局有限公司",
+      "plantTypes": [
+        "污水厂"
+      ],
+      "region": "南",
+      "plantCount": 1,
+      "wastewaterCount": 1,
+      "waterCount": 0,
+      "capacity": 0.0,
+      "stations": [
+        {
+          "name": "东莞市大朗竹山水质净化厂",
+          "bidTags": [
+            "APC"
+          ]
+        }
+      ],
+      "plantGroups": [
+        {
+          "type": "污水厂",
+          "count": 1,
+          "stations": [
+            {
+              "name": "东莞市大朗竹山水质净化厂",
+              "bidTags": [
+                "APC"
+              ]
+            }
+          ]
+        }
+      ],
+      "lon": 113.7518,
+      "lat": 23.0207,
+      "id": "p35",
       "cityCustomerIndex": 0,
-      "cityCustomerTotal": 2
+      "cityCustomerTotal": 3
     },
     {
       "province": "广东",
@@ -3104,7 +3158,8 @@ const DATA = {
         {
           "name": "南庄污水处理厂",
           "bidTags": [
-            "WP"
+            "WP",
+            "APC"
           ]
         }
       ],
@@ -3158,7 +3213,8 @@ const DATA = {
             {
               "name": "南庄污水处理厂",
               "bidTags": [
-                "WP"
+                "WP",
+                "APC"
               ]
             }
           ]
@@ -3166,7 +3222,7 @@ const DATA = {
       ],
       "lon": 113.1214,
       "lat": 23.0218,
-      "id": "p35",
+      "id": "p36",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 3
     },
@@ -3362,7 +3418,7 @@ const DATA = {
       ],
       "lon": 113.1214,
       "lat": 23.0218,
-      "id": "p36",
+      "id": "p37",
       "cityCustomerIndex": 2,
       "cityCustomerTotal": 3
     },
@@ -3653,7 +3709,7 @@ const DATA = {
       ],
       "lon": 113.1214,
       "lat": 23.0218,
-      "id": "p37",
+      "id": "p38",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 3
     },
@@ -3693,7 +3749,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p38",
+      "id": "p39",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 7
     },
@@ -3733,7 +3789,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p39",
+      "id": "p40",
       "cityCustomerIndex": 2,
       "cityCustomerTotal": 7
     },
@@ -3773,7 +3829,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p40",
+      "id": "p41",
       "cityCustomerIndex": 3,
       "cityCustomerTotal": 7
     },
@@ -3939,7 +3995,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p41",
+      "id": "p42",
       "cityCustomerIndex": 4,
       "cityCustomerTotal": 7
     },
@@ -4087,7 +4143,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p42",
+      "id": "p43",
       "cityCustomerIndex": 5,
       "cityCustomerTotal": 7
     },
@@ -4151,7 +4207,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p43",
+      "id": "p44",
       "cityCustomerIndex": 6,
       "cityCustomerTotal": 7
     },
@@ -4191,7 +4247,7 @@ const DATA = {
       ],
       "lon": 113.2644,
       "lat": 23.1291,
-      "id": "p44",
+      "id": "p45",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 7
     },
@@ -4231,7 +4287,7 @@ const DATA = {
       ],
       "lon": 116.122,
       "lat": 24.2884,
-      "id": "p45",
+      "id": "p46",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -4271,7 +4327,7 @@ const DATA = {
       ],
       "lon": 116.6819,
       "lat": 23.3541,
-      "id": "p46",
+      "id": "p47",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -4311,7 +4367,7 @@ const DATA = {
       ],
       "lon": 113.0819,
       "lat": 22.5787,
-      "id": "p47",
+      "id": "p48",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -4351,7 +4407,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p48",
+      "id": "p49",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 8
     },
@@ -4391,7 +4447,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p49",
+      "id": "p50",
       "cityCustomerIndex": 2,
       "cityCustomerTotal": 8
     },
@@ -4433,7 +4489,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p50",
+      "id": "p51",
       "cityCustomerIndex": 3,
       "cityCustomerTotal": 8
     },
@@ -4473,7 +4529,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p51",
+      "id": "p52",
       "cityCustomerIndex": 4,
       "cityCustomerTotal": 8
     },
@@ -4558,7 +4614,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p52",
+      "id": "p53",
       "cityCustomerIndex": 5,
       "cityCustomerTotal": 8
     },
@@ -4598,7 +4654,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p53",
+      "id": "p54",
       "cityCustomerIndex": 6,
       "cityCustomerTotal": 8
     },
@@ -4707,7 +4763,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p54",
+      "id": "p55",
       "cityCustomerIndex": 7,
       "cityCustomerTotal": 8
     },
@@ -4929,7 +4985,7 @@ const DATA = {
       ],
       "lon": 114.0579,
       "lat": 22.5431,
-      "id": "p55",
+      "id": "p56",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 8
     },
@@ -4969,7 +5025,7 @@ const DATA = {
       ],
       "lon": 110.3594,
       "lat": 21.2707,
-      "id": "p56",
+      "id": "p57",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5011,7 +5067,7 @@ const DATA = {
       ],
       "lon": 116.6323,
       "lat": 23.6618,
-      "id": "p57",
+      "id": "p58",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5096,7 +5152,7 @@ const DATA = {
       ],
       "lon": 113.5767,
       "lat": 22.2707,
-      "id": "p58",
+      "id": "p59",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5138,7 +5194,7 @@ const DATA = {
       ],
       "lon": 112.465,
       "lat": 23.0472,
-      "id": "p59",
+      "id": "p60",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5180,7 +5236,7 @@ const DATA = {
       ],
       "lon": 111.9822,
       "lat": 21.8579,
-      "id": "p60",
+      "id": "p61",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5220,7 +5276,7 @@ const DATA = {
       ],
       "lon": 108.3669,
       "lat": 22.817,
-      "id": "p61",
+      "id": "p62",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 2
     },
@@ -5296,7 +5352,7 @@ const DATA = {
       ],
       "lon": 108.3669,
       "lat": 22.817,
-      "id": "p62",
+      "id": "p63",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 2
     },
@@ -5336,7 +5392,7 @@ const DATA = {
       ],
       "lon": 108.3538,
       "lat": 21.6869,
-      "id": "p63",
+      "id": "p64",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5376,7 +5432,7 @@ const DATA = {
       ],
       "lon": 118.7969,
       "lat": 32.0603,
-      "id": "p64",
+      "id": "p65",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5416,7 +5472,47 @@ const DATA = {
       ],
       "lon": 121.6552,
       "lat": 31.8119,
-      "id": "p65",
+      "id": "p66",
+      "cityCustomerIndex": 0,
+      "cityCustomerTotal": 1
+    },
+    {
+      "province": "江苏",
+      "city": "太仓",
+      "customer": "苏州上善市政环境工程有限公司",
+      "plantTypes": [
+        "污水厂"
+      ],
+      "region": "东",
+      "plantCount": 1,
+      "wastewaterCount": 1,
+      "waterCount": 0,
+      "capacity": 0.0,
+      "stations": [
+        {
+          "name": "太仓市双凤镇工业污水处理厂",
+          "bidTags": [
+            "APC"
+          ]
+        }
+      ],
+      "plantGroups": [
+        {
+          "type": "污水厂",
+          "count": 1,
+          "stations": [
+            {
+              "name": "太仓市双凤镇工业污水处理厂",
+              "bidTags": [
+                "APC"
+              ]
+            }
+          ]
+        }
+      ],
+      "lon": 118.7969,
+      "lat": 32.0603,
+      "id": "p67",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5456,7 +5552,7 @@ const DATA = {
       ],
       "lon": 120.574,
       "lat": 32.3716,
-      "id": "p66",
+      "id": "p68",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5496,7 +5592,7 @@ const DATA = {
       ],
       "lon": 119.9741,
       "lat": 31.8112,
-      "id": "p67",
+      "id": "p69",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5536,7 +5632,7 @@ const DATA = {
       ],
       "lon": 120.3119,
       "lat": 31.4912,
-      "id": "p68",
+      "id": "p70",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5580,7 +5676,7 @@ const DATA = {
       ],
       "lon": 119.0153,
       "lat": 33.6104,
-      "id": "p69",
+      "id": "p71",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5620,7 +5716,7 @@ const DATA = {
       ],
       "lon": 120.5853,
       "lat": 31.2989,
-      "id": "p70",
+      "id": "p72",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 5
     },
@@ -5660,7 +5756,7 @@ const DATA = {
       ],
       "lon": 120.5853,
       "lat": 31.2989,
-      "id": "p71",
+      "id": "p73",
       "cityCustomerIndex": 2,
       "cityCustomerTotal": 5
     },
@@ -5700,7 +5796,7 @@ const DATA = {
       ],
       "lon": 120.5853,
       "lat": 31.2989,
-      "id": "p72",
+      "id": "p74",
       "cityCustomerIndex": 3,
       "cityCustomerTotal": 5
     },
@@ -5740,7 +5836,7 @@ const DATA = {
       ],
       "lon": 120.5853,
       "lat": 31.2989,
-      "id": "p73",
+      "id": "p75",
       "cityCustomerIndex": 4,
       "cityCustomerTotal": 5
     },
@@ -5780,7 +5876,7 @@ const DATA = {
       ],
       "lon": 120.5853,
       "lat": 31.2989,
-      "id": "p74",
+      "id": "p76",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 5
     },
@@ -5820,7 +5916,7 @@ const DATA = {
       ],
       "lon": 119.425,
       "lat": 32.1896,
-      "id": "p75",
+      "id": "p77",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5860,7 +5956,7 @@ const DATA = {
       ],
       "lon": 115.9928,
       "lat": 29.712,
-      "id": "p76",
+      "id": "p78",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -5900,7 +5996,7 @@ const DATA = {
       ],
       "lon": 115.8582,
       "lat": 28.682,
-      "id": "p77",
+      "id": "p79",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 2
     },
@@ -5942,7 +6038,7 @@ const DATA = {
       ],
       "lon": 115.8582,
       "lat": 28.682,
-      "id": "p78",
+      "id": "p80",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 2
     },
@@ -5982,7 +6078,7 @@ const DATA = {
       ],
       "lon": 114.8863,
       "lat": 40.7675,
-      "id": "p79",
+      "id": "p81",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6022,7 +6118,7 @@ const DATA = {
       ],
       "lon": 114.5025,
       "lat": 38.0455,
-      "id": "p80",
+      "id": "p82",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6107,7 +6203,7 @@ const DATA = {
       ],
       "lon": 115.8605,
       "lat": 39.0427,
-      "id": "p81",
+      "id": "p83",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6147,7 +6243,7 @@ const DATA = {
       ],
       "lon": 113.6254,
       "lat": 34.7466,
-      "id": "p82",
+      "id": "p84",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6187,7 +6283,7 @@ const DATA = {
       ],
       "lon": 120.2416,
       "lat": 29.2894,
-      "id": "p83",
+      "id": "p85",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6227,7 +6323,7 @@ const DATA = {
       ],
       "lon": 121.4208,
       "lat": 28.6557,
-      "id": "p84",
+      "id": "p86",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6240,9 +6336,9 @@ const DATA = {
         "自来水厂"
       ],
       "region": "东",
-      "plantCount": 6,
+      "plantCount": 7,
       "wastewaterCount": 3,
-      "waterCount": 3,
+      "waterCount": 4,
       "capacity": 167.0,
       "stations": [
         {
@@ -6287,6 +6383,12 @@ const DATA = {
           "bidTags": [
             "APC"
           ]
+        },
+        {
+          "name": "陆中湾水厂",
+          "bidTags": [
+            "WP"
+          ]
         }
       ],
       "plantGroups": [
@@ -6319,7 +6421,7 @@ const DATA = {
         },
         {
           "type": "自来水厂",
-          "count": 3,
+          "count": 4,
           "stations": [
             {
               "name": "东钱湖水厂",
@@ -6342,13 +6444,19 @@ const DATA = {
               "bidTags": [
                 "APC"
               ]
+            },
+            {
+              "name": "陆中湾水厂",
+              "bidTags": [
+                "WP"
+              ]
             }
           ]
         }
       ],
       "lon": 121.55,
       "lat": 29.875,
-      "id": "p85",
+      "id": "p87",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 2
     },
@@ -6388,7 +6496,7 @@ const DATA = {
       ],
       "lon": 121.55,
       "lat": 29.875,
-      "id": "p86",
+      "id": "p88",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 2
     },
@@ -6430,7 +6538,7 @@ const DATA = {
       ],
       "lon": 120.1551,
       "lat": 30.2741,
-      "id": "p87",
+      "id": "p89",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6470,7 +6578,7 @@ const DATA = {
       ],
       "lon": 120.565,
       "lat": 30.63,
-      "id": "p88",
+      "id": "p90",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6510,7 +6618,7 @@ const DATA = {
       ],
       "lon": 120.6994,
       "lat": 27.9949,
-      "id": "p89",
+      "id": "p91",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 2
     },
@@ -6550,7 +6658,7 @@ const DATA = {
       ],
       "lon": 120.6994,
       "lat": 27.9949,
-      "id": "p90",
+      "id": "p92",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 2
     },
@@ -6592,7 +6700,7 @@ const DATA = {
       ],
       "lon": 120.5821,
       "lat": 29.9971,
-      "id": "p91",
+      "id": "p93",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6651,7 +6759,7 @@ const DATA = {
       ],
       "lon": 119.6495,
       "lat": 29.0895,
-      "id": "p92",
+      "id": "p94",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6715,7 +6823,7 @@ const DATA = {
       ],
       "lon": 109.5119,
       "lat": 18.2528,
-      "id": "p93",
+      "id": "p95",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 2
     },
@@ -6915,7 +7023,7 @@ const DATA = {
       ],
       "lon": 109.5119,
       "lat": 18.2528,
-      "id": "p94",
+      "id": "p96",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 2
     },
@@ -6957,7 +7065,7 @@ const DATA = {
       ],
       "lon": 110.1983,
       "lat": 20.044,
-      "id": "p95",
+      "id": "p97",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -6997,7 +7105,7 @@ const DATA = {
       ],
       "lon": 111.7605,
       "lat": 30.4258,
-      "id": "p96",
+      "id": "p98",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -7037,7 +7145,7 @@ const DATA = {
       ],
       "lon": 114.3054,
       "lat": 30.5928,
-      "id": "p97",
+      "id": "p99",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 3
     },
@@ -7077,7 +7185,7 @@ const DATA = {
       ],
       "lon": 114.3054,
       "lat": 30.5928,
-      "id": "p98",
+      "id": "p100",
       "cityCustomerIndex": 2,
       "cityCustomerTotal": 3
     },
@@ -7117,7 +7225,7 @@ const DATA = {
       ],
       "lon": 114.3054,
       "lat": 30.5928,
-      "id": "p99",
+      "id": "p101",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 3
     },
@@ -7157,7 +7265,7 @@ const DATA = {
       ],
       "lon": 112.9388,
       "lat": 28.2282,
-      "id": "p100",
+      "id": "p102",
       "cityCustomerIndex": 1,
       "cityCustomerTotal": 3
     },
@@ -7197,7 +7305,7 @@ const DATA = {
       ],
       "lon": 112.9388,
       "lat": 28.2282,
-      "id": "p101",
+      "id": "p103",
       "cityCustomerIndex": 2,
       "cityCustomerTotal": 3
     },
@@ -7237,7 +7345,7 @@ const DATA = {
       ],
       "lon": 112.9388,
       "lat": 28.2282,
-      "id": "p102",
+      "id": "p104",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 3
     },
@@ -7277,7 +7385,7 @@ const DATA = {
       ],
       "lon": 118.6757,
       "lat": 24.8741,
-      "id": "p103",
+      "id": "p105",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -7319,7 +7427,7 @@ const DATA = {
       ],
       "lon": 121.6147,
       "lat": 38.914,
-      "id": "p104",
+      "id": "p106",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -7359,7 +7467,7 @@ const DATA = {
       ],
       "lon": 121.9795,
       "lat": 39.6271,
-      "id": "p105",
+      "id": "p107",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -7399,7 +7507,7 @@ const DATA = {
       ],
       "lon": 122.0707,
       "lat": 41.1199,
-      "id": "p106",
+      "id": "p108",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -7494,7 +7602,7 @@ const DATA = {
       ],
       "lon": 106.5516,
       "lat": 29.563,
-      "id": "p107",
+      "id": "p109",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     },
@@ -7534,7 +7642,7 @@ const DATA = {
       ],
       "lon": 102.1043,
       "lat": 36.502,
-      "id": "p108",
+      "id": "p110",
       "cityCustomerIndex": 0,
       "cityCustomerTotal": 1
     }
